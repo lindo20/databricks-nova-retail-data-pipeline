@@ -1,0 +1,5 @@
+SELECT *
+FROM workspace.default.gold_customer_performance
+WHERE customer_name IS NOT NULL
+  AND loyalty_tier IS NOT NULL
+ORDER BY total_revenue DESC;
