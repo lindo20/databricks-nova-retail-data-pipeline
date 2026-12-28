@@ -1,0 +1,3 @@
+SELECT *
+FROM workspace.default.gold_loyalty_analysis
+ORDER BY total_revenue DESC;
