@@ -1,0 +1,7 @@
+SELECT
+    product_name,
+    category,
+    total_units_sold,
+    total_revenue
+FROM workspace.default.gold_product_performance
+ORDER BY total_revenue DESC;
