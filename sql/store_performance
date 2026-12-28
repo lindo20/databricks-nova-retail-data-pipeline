@@ -1,0 +1,3 @@
+SELECT *
+FROM workspace.default.gold_store_performance
+ORDER BY total_revenue DESC;
