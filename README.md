@@ -1,11 +1,8 @@
 
-<img width="1887" height="722" alt="Nova Retail dashboard(1)" src="https://github.com/user-attachments/assets/96cb35f1-e267-4b60-9264-61f88b7802a0" />
-<img width="1902" height="827" alt="Nova Retail dashboard" src="https://github.com/user-attachments/assets/3a537ba8-ae33-4127-ad31-19d30343df54" />
-
-
-
 # Nova Retail – End-to-End Data Engineering Pipeline
 
+<img width="1887" height="722" alt="Nova Retail dashboard(1)" src="https://github.com/user-attachments/assets/96cb35f1-e267-4b60-9264-61f88b7802a0" />
+<img width="1902" height="827" alt="Nova Retail dashboard" src="https://github.com/user-attachments/assets/3a537ba8-ae33-4127-ad31-19d30343df54" />
 ## Project Overview
 
 This project implements an end-to-end retail data engineering pipeline using **Databricks, PySpark and SQL**.
@@ -42,15 +39,28 @@ The project uses five CSV files:
 ## Project Structure
 
 ```text
-data/
-  raw/
-notebooks/
-  bronze_ingestion.py
-  silver_transformation.py
-  gold_analytics.sql
- 
-images/
-docs/
+databricks-nova-retail-data-pipeline/
+│
+├── data/
+│   └── raw/
+│
+├── notebooks/
+│   ├── 01_bronze_ingestion.py
+│   ├── 02_silver_transformation.py
+│   ├── 03_gold_analytics.sql
+│
+│
+├── sql/
+│ 
+├── images/
+│   ├── architecture.png
+│   ├── dashboard.png
+│
+├── docs/
+│   ├── data_dictionary.md
+│
+├── README.md
+└── requirements.txt
 ```
 
 ## Dashboard
